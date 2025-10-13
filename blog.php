@@ -6,9 +6,6 @@ error_reporting(E_ALL);
 //include 'connexion_db.php'; // si le fichier n'existe pas => pas d'erreur.
 require 'connexion_db.php'; // si le fichier n'existe pas => fatal error.
 
-/**
- * @var $pdo PDO
- */
 
 //récuperer tous les articles trié par ordre de création
 $requete = $pdo->query("SELECT * FROM articles ORDER BY date_creation DESC");
@@ -22,6 +19,7 @@ $requete = $pdo->query("SELECT * FROM articles ORDER BY date_creation DESC");
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Mon blog</title>
+
 </head>
 <body>
 <h1>
@@ -65,6 +63,14 @@ $requete = $pdo->query("SELECT * FROM articles ORDER BY date_creation DESC");
             </form>
 
         </div>
+<br>
+ <form action="modifier_article.php" method="get">
+        <input type="hidden" name="id" value="<?php echo $article['id'] ?>">
+        <button type="submit" style="font-weight: bold; color: blue;">
+            Modifier l'article
+        </button>
+    </form>
+</div>
     </article>
     <hr>
 <?php endwhile; ?>

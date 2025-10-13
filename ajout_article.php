@@ -32,6 +32,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <title>
         Ajouter un article
     </title>
+
 </head>
 <body>
 <h1>

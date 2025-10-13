@@ -1,8 +1,8 @@
 <?php
 
 $dsn = "mysql:host=localhost;dbname=demo;charset=utf8";
-$user = "*****";
-$password = "*****";
+$user = "root";
+$password = "";
 
 try {
     $pdo = new PDO($dsn, $user, $password);
