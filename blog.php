@@ -56,7 +56,7 @@ include 'header.php';
             </a>
             <form action="supprimer_article.php" method="post">
                 <input type="hidden" name="id" value="<?php echo $article['id'] ?>">
-                <button type="submit" style="font-weight: bold;color: red">
+                <button type="submit" style="font-weight: bold">
                     Supprimer l'article
                 </button>
             </form>
