@@ -6,6 +6,8 @@ error_reporting(E_ALL);
 //include 'connexion_db.php'; // si le fichier n'existe pas => pas d'erreur.
 require 'connexion_db.php'; // si le fichier n'existe pas => fatal error.
 
+
+
 /**
  * @var $pdo PDO
  */
@@ -21,9 +23,12 @@ include 'header.php';
 <h1>
     Mon blog
 </h1>
+
+
 <a href="ajout_article.php">
     Ajouter un nouvel article
 </a>
+
 <hr>
 <!--Boucler sur tous les articles en mode tableau assiociatif ['clé' => 'valeur']-->
 <?php while ($article = $requete->fetch(PDO::FETCH_ASSOC)): ?>

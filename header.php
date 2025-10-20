@@ -14,4 +14,6 @@
     <a href="blog.php">Accueil</a>
     <a href="ajout_article.php">Ajouter un article</a>
     <a href="connexion.php">Connexion</a>
+    <a href="inscription.php">Inscription</a>
+    <a href="deconnexion.php">Déconnexion</a>
 </nav>
